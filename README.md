@@ -23,8 +23,8 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 ```
 /*
 Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
-Developed by: Gayathri D
-RegisterNumber: 212224220028
+Developed by: Robinson R 
+RegisterNumber: 212224060218 
 */
 ```
 ```
